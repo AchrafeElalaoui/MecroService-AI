@@ -1,7 +1,7 @@
-package org.sdia.companyservice.entities.dtos;
+package org.sdia.companyservice.dtos;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
-import org.sdia.companyservice.entities.enums.CompanyDomain;
+import org.sdia.companyservice.enums.CompanyDomain;
 
 import java.util.Date;
 

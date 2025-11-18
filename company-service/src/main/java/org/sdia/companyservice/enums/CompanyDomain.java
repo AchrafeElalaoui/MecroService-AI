@@ -1,4 +1,4 @@
-package org.sdia.companyservice.entities.enums;
+package org.sdia.companyservice.enums;
 
 public enum CompanyDomain {
     IT,

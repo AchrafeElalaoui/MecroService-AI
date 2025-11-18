@@ -1,14 +1,12 @@
-package org.sdia.companyservice.entities.dtos;
+package org.sdia.companyservice.dtos;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.PastOrPresent;
 import jakarta.validation.constraints.Size;
-import org.sdia.companyservice.entities.enums.CompanyDomain;
+import org.sdia.companyservice.enums.CompanyDomain;
 
-import java.math.BigDecimal;
-import java.time.LocalDate;
 import java.util.Date;
 
 public record CompanyRequest(
