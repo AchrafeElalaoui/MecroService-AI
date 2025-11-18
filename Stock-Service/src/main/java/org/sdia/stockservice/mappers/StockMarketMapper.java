@@ -3,7 +3,9 @@ package org.sdia.stockservice.mappers;
 import org.sdia.stockservice.dto.StockMarketRequest;
 import org.sdia.stockservice.dto.StockMarketResponse;
 import org.sdia.stockservice.entities.StockMarket;
+import org.springframework.stereotype.Component;
 
+@Component
 public class StockMarketMapper {
 
     public static StockMarketResponse toResponse(StockMarket sm) {

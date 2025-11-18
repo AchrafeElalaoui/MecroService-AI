@@ -11,5 +11,6 @@ import org.springframework.stereotype.Repository;
 public interface StockMarketRepository extends JpaRepository<StockMarket, Long> {
 
      StockMarket findTopByCompanyIdOrderByStockDateDesc(Long companyId);
+
 }
 
