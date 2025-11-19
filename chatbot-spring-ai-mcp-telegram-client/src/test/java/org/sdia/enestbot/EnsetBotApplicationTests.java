@@ -1,10 +1,10 @@
-package org.sdia.enstbot;
+package org.sdia.enestbot;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class EnstBotApplicationTests {
+class EnsetBotApplicationTests {
 
     @Test
     void contextLoads() {

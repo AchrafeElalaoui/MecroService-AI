@@ -15,6 +15,7 @@ import java.util.List;
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/api/stocks")
+@CrossOrigin("*")
 public class StockMarketController {
 
     private final StockMarketService stockMarketService;
@@ -35,7 +36,7 @@ public class StockMarketController {
         return ResponseEntity.noContent().build();
     }
 
-    @GetMapping("/update-company-price/{companyId}")
+    @PatchMapping("/update-company-price/{companyId}")
     public ResponseEntity<Company> updateCompanyPrice(@PathVariable Long companyId) {
         return ResponseEntity.ok(stockMarketService.updateCurrentPriceFromLastCotation(companyId));
     }

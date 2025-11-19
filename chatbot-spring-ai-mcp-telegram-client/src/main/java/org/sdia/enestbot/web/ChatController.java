@@ -1,6 +1,6 @@
-package org.sdia.enstbot.web;
+package org.sdia.enestbot.web;
 
-import org.sdia.enstbot.agents.AIAgent;
+import org.sdia.enestbot.agents.AIAgent;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;

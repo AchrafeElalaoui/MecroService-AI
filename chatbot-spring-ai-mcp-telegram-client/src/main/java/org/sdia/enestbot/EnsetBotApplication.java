@@ -1,13 +1,13 @@
-package org.sdia.enstbot;
+package org.sdia.enestbot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EnstBotApplication {
+public class EnsetBotApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(EnstBotApplication.class, args);
+        SpringApplication.run(EnsetBotApplication.class, args);
     }
 
 }

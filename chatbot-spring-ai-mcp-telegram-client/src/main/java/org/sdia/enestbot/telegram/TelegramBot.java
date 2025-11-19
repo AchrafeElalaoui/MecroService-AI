@@ -1,7 +1,7 @@
-package org.sdia.enstbot.telegram;
+package org.sdia.enestbot.telegram;
 
 import jakarta.annotation.PostConstruct;
-import org.sdia.enstbot.agents.AIAgent;
+import org.sdia.enestbot.agents.AIAgent;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import org.telegram.telegrambots.bots.TelegramLongPollingBot;

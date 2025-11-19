@@ -1,0 +1,93 @@
+<div class="container mt-4">
+
+  <div class="card mb-4">
+    <div class="card-header bg-success text-white">
+      <h5 class="mb-0">Add New Stock</h5>
+    </div>
+    <div class="card-body">
+      <form (ngSubmit)="addCotation()">
+        <div class="row mb-3">
+          <div class="col">
+            <label class="form-label">Stock Date</label>
+            <input type="date" class="form-control"
+                   [(ngModel)]="newStock.stockDate" name="stockDate">
+          </div>
+          <div class="col">
+            <label class="form-label">Company ID</label>
+            <input type="number" class="form-control"
+                   [(ngModel)]="newStock.companyId" name="companyId">
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label class="form-label">Open Value</label>
+            <input type="number" class="form-control"
+                   [(ngModel)]="newStock.openValue" name="openValue">
+          </div>
+          <div class="col">
+            <label class="form-label">Close Value</label>
+            <input type="number" class="form-control"
+                   [(ngModel)]="newStock.closeValue" name="closeValue">
+          </div>
+          <div class="col">
+            <label class="form-label">Volume</label>
+            <input type="number" class="form-control"
+                   [(ngModel)]="newStock.volume" name="volume">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+          Add Cotation
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="card shadow-sm">
+    <div class="card-header bg-primary text-white">
+      <h4 class="mb-0">Stock Market Data</h4>
+    </div>
+
+    <div class="card-body">
+
+      <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Stock Date</th>
+          <th>Company ID</th>
+          <th>Open Value</th>
+          <th>Close Value</th>
+          <th>Volume</th>
+          <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr *ngFor="let element of this.stocks">
+          <td>{{ element.id }}</td>
+          <td>{{ element.stockDate | date:'yyyy-MM-dd' }}</td>
+          <td>{{ element.companyId }}</td>
+          <td>{{ element.openValue }}</td>
+          <td>{{ element.closeValue }}</td>
+          <td>{{ element.volume }}</td>
+          <td>
+            <button
+              class="btn btn-danger btn-sm"
+              (click)="deleteCotation(element.id)">
+              Delete
+            </button>
+            <button
+              class="btn btn-outline-info btn-sm"
+              (click)="updateCompanyPrice(element.companyId)">
+              updateCompanyPrice
+            </button>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+</div>
